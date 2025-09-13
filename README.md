@@ -1,8 +1,3 @@
----
-output:
-  pdf_document: default
-  html_document: default
----
 # Overview
 Leavitt, T. and V. Rivera-Burgos (2024). Audit experiments of racial discrimination and the importance of symmetry in exposure to cues. _Political Analysis_, 32(4), 445-462. DOI: [10.1017/pan.2024.3](https://doi.org/10.1017/pan.2024.3)
 
