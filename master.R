@@ -3,10 +3,6 @@
 ## Clear R environment
 rm(list = ls())
 
-## Set working directory
-setwd("../Replication")
-
-
 # Install packages --------------------------------------------------------
 
 source("install_packages.R")
